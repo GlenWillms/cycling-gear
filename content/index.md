@@ -11,11 +11,13 @@ A reference for the connected device ecosystem across two bikes — specs, conne
 
 - [[Canyon Grizl CF 8 Di2]] — carbon gravel/adventure bike with Shimano GRX Di2 electronic shifting
 - [[Transition Relay Alloy PNW]] — aluminium enduro e-MTB with Fazua Ride 60 motor
+- [[Peloton Bike+]] — indoor smart bike with native Apple Watch GymKit integration
 
 ## Network Overview
 
-- [[Cycling PAN]] — full device network for the Canyon: sensors, head unit, watch, audio, and protocol map
+- [[Cycling PAN]] — device network for the Canyon: sensors, head unit, watch, audio, and protocol map
 - [[Relay PAN]] — device network for the Transition Relay
+- [[Peloton PAN]] — device network for the Peloton: direct Watch ↔ bike connection via GymKit
 
 ## Components
 
@@ -49,3 +51,4 @@ A reference for the connected device ecosystem across two bikes — specs, conne
 | [[Bluetooth Classic]] | Audio streaming — iPhone → Shokz |
 | [[GPS]] | Position and elevation — Garmin Edge MTB, Apple Watch Ultra 1 |
 | [[E-TUBE]] | Shimano Di2 internal wired bus |
+| [[GymKit]] | Direct Apple Watch ↔ Peloton Bike+ connection |
