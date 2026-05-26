@@ -9,17 +9,17 @@ A reference document describing the connected device ecosystem used while riding
 ```mermaid
 graph TB
     subgraph Bike["🏠 Peloton Bike+"]
-        Peloton["Peloton Bike+\nIndoor Smart Bike"]
+        Peloton["Peloton Bike+"]
     end
 
     subgraph Wrist["Wrist"]
         Watch["Apple Watch Ultra 1"]
     end
 
-    Internet["Peloton Cloud\n(Classes & Leaderboard)"]
+    Internet["Peloton Cloud"]
 
-    Peloton -- "GymKit (BLE)\nCadence, Output, Calories" --> Watch
-    Watch   -- "GymKit (BLE)\nHeart Rate"                --> Peloton
+    Peloton -- "GymKit  ·  Cadence, Output, Calories" --> Watch
+    Watch   -- "GymKit  ·  Heart Rate"                --> Peloton
     Peloton -- "Wi-Fi"                                   --> Internet
 ```
 

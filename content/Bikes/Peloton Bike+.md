@@ -20,17 +20,17 @@ In the Peloton scenario, the [[Apple Watch Ultra 1]] connects directly to the Bi
 ```mermaid
 graph TB
     subgraph Bike["🚴 Peloton Bike+"]
-        Peloton["Peloton Bike+\nSmart Indoor Bike"]
+        Peloton["Peloton Bike+"]
     end
 
     subgraph Wrist["Wrist"]
         Watch["Apple Watch Ultra 1"]
     end
 
-    Internet["Peloton Cloud\n(Classes & Leaderboard)"]
+    Internet["Peloton Cloud"]
 
-    Peloton -- "GymKit (Bluetooth LE)\nCadence, Output, Calories → Watch\nHeart Rate → Bike" --> Watch
-    Watch   -- "GymKit (Bluetooth LE)\nHeart Rate"                                           --> Peloton
+    Peloton -- "GymKit  ·  Cadence, Output, Calories" --> Watch
+    Watch   -- "GymKit  ·  Heart Rate"                --> Peloton
     Peloton -- "Wi-Fi"                                                                        --> Internet
 ```
 

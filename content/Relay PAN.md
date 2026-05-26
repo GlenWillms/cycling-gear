@@ -9,23 +9,23 @@ A reference document describing the connected device ecosystem used while riding
 ```mermaid
 graph TB
     subgraph Bike["🚵 Transition Relay PNW Alloy GX"]
-        Fazua["Fazua Ride 60\nE-Bike Motor System"]
+        Fazua["Fazua Ride 60"]
     end
 
     subgraph Head["Handlebar"]
-        Garmin["Garmin Edge MTB\nBike Computer / GPS"]
+        Garmin["Garmin Edge MTB"]
     end
 
     subgraph Wrist["Wrist"]
         Watch["Apple Watch Ultra 1"]
-        Watchlink["Watchlink\nANT+ → BLE Bridge"]
+        Watchlink["Watchlink"]
     end
 
     subgraph Pocket["Jersey Pocket"]
         iPhone["iPhone 16 Pro Max"]
     end
 
-    Shokz["Shokz OpenRun Pro 2\nBone Conduction Headphones"]
+    Shokz["Shokz OpenRun Pro 2"]
 
     Fazua   -- "ANT+  ·  Mode, Battery, Power & Cadence"      --> Garmin
     Garmin  -- "ANT+"                                        --> Watchlink

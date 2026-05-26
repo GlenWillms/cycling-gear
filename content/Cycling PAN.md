@@ -9,25 +9,25 @@ A reference document describing the connected device ecosystem used while riding
 ```mermaid
 graph TB
     subgraph Bike["🚴 Canyon Grizl CF 8 Di2"]
-        Di2["Shimano Di2\nElectronic Groupset"]
-        Favero["Favero Assioma SPD\nPower Meter Pedals"]
+        Di2["Shimano Di2"]
+        Favero["Favero Assioma SPD"]
     end
 
     subgraph Head["Handlebar"]
-        Garmin["Garmin Edge MTB\nBike Computer / GPS"]
+        Garmin["Garmin Edge MTB"]
     end
 
     subgraph Wrist["Wrist"]
         Watch["Apple Watch Ultra 1"]
-        Watchlink["Watchlink\nANT+ → BLE Bridge"]
+        Watchlink["Watchlink"]
     end
 
     subgraph Pocket["Jersey Pocket"]
         iPhone["iPhone 16 Pro Max"]
     end
 
-    Shokz["Shokz OpenRun Pro 2\nBone Conduction Headphones"]
-    Varia["Garmin Varia\nRadar Tail Light"]
+    Shokz["Shokz OpenRun Pro 2"]
+    Varia["Garmin Varia"]
 
     Favero  -- "ANT+  ·  Power & Cadence"         --> Garmin
     Di2     -- "ANT+ / E-TUBE  ·  Gear & Battery" --> Garmin
