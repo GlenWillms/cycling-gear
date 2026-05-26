@@ -17,7 +17,7 @@ A reference for the connected device ecosystem across two bikes — specs, conne
 
 - [[Cycling PAN]] — device network for the Canyon: sensors, head unit, watch, audio, and protocol map
 - [[Relay PAN]] — device network for the Transition Relay
-- [[Peloton PAN]] — device network for the Peloton: direct Watch ↔ bike connection via GymKit
+- [[Peloton PAN]] — device network for the Peloton: direct Watch ↔ bike via GymKit, no phone or headphones
 
 ## Components
 

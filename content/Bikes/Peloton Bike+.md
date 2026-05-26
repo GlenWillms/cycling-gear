@@ -15,7 +15,7 @@ Peloton's flagship indoor smart bike. The Bike+ is distinguished from the origin
 
 ## In the Network
 
-In the Peloton scenario, the [[Apple Watch Ultra 1]] connects directly to the Bike+ via [[GymKit]] — no [[Watchlink]] bridge is needed. The bike and Watch exchange data bidirectionally over Bluetooth LE.
+In the Peloton scenario, the [[Apple Watch Ultra 1]] connects directly to the Bike+ via [[GymKit]] — no [[Watchlink]] bridge is needed. The Bike+'s built-in speakers handle audio; no phone or headphones are required.
 
 ```mermaid
 graph TB
@@ -27,23 +27,18 @@ graph TB
         Watch["Apple Watch Ultra 1"]
     end
 
-    subgraph Pocket["Jersey Pocket"]
-        iPhone["iPhone 16 Pro Max"]
-    end
-
-    Shokz["Shokz OpenRun Pro 2\nBone Conduction Headphones"]
+    Internet["Peloton Cloud\n(Classes & Leaderboard)"]
 
     Peloton -- "GymKit (Bluetooth LE)\nCadence, Output, Calories → Watch\nHeart Rate → Bike" --> Watch
-    Watch   -- "Bluetooth"                        --> iPhone
-    iPhone  -- "Bluetooth (A2DP)"                 --> Shokz
+    Watch   -- "GymKit (Bluetooth LE)\nHeart Rate"                                           --> Peloton
+    Peloton -- "Wi-Fi"                                                                        --> Internet
 ```
 
 | Connection | Protocol | Direction | Data |
 |------------|----------|-----------|------|
 | [[Apple Watch Ultra 1]] | [[GymKit]] (Bluetooth LE) | Bike → Watch | Cadence, output, calories, distance |
 | [[Apple Watch Ultra 1]] | [[GymKit]] (Bluetooth LE) | Watch → Bike | Heart rate |
-| [[iPhone 16 Pro Max]] | Bluetooth | Watch ↔ iPhone | Sync, notifications |
-| [[Shokz OpenRun Pro 2]] | Bluetooth Classic (A2DP) | iPhone → Shokz | Audio |
+| Peloton Cloud | Wi-Fi | Bike → Internet | Class streaming, leaderboard, workout upload |
 
 ---
 
@@ -123,11 +118,4 @@ This is purely mechanical — it operates via the Bike+'s internal motor control
 
 ## Audio During Indoor Rides
 
-The Bike+'s built-in speakers handle class audio by default. For private listening, two options:
-
-| Option | Setup |
-|--------|-------|
-| Bluetooth headphones → Peloton tablet | Pair directly to the Bike+'s Android tablet for class audio |
-| [[Shokz OpenRun Pro 2]] → [[iPhone 16 Pro Max]] | Use iPhone for music/podcast audio independently of the Peloton class |
-
-The [[Shokz OpenRun Pro 2]] open-ear design means class audio from the Peloton speakers remains audible even while wearing the headphones — both audio sources can coexist.
+The Bike+'s built-in 2.2-channel stereo speakers handle class audio. No phone or external headphones are needed.
