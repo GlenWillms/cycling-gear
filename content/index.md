@@ -39,3 +39,13 @@ A reference for the connected device ecosystem across two bikes — specs, conne
 | [[Apple Watch Ultra 1]] | GPS sports watch |
 | [[iPhone 16 Pro Max]] | Smartphone |
 | [[Shokz OpenRun Pro 2]] | Bone conduction headphones |
+
+## Protocols
+
+| Protocol | Role |
+|----------|------|
+| [[ANT+]] | Sensor → head unit (power, gear, radar, motor) |
+| [[Bluetooth LE]] | Head unit bridge → Apple Watch; Watch ↔ iPhone |
+| [[Bluetooth Classic]] | Audio streaming — iPhone → Shokz |
+| [[GPS]] | Position and elevation — Garmin Edge MTB, Apple Watch Ultra 1 |
+| [[E-TUBE]] | Shimano Di2 internal wired bus |

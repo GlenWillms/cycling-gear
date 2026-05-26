@@ -110,10 +110,10 @@ Bone-conduction headphones connected to the [[iPhone 16 Pro Max]] via Bluetooth.
 
 | Protocol | Frequency | Used By |
 |----------|-----------|---------|
-| ANT+ | 2.4 GHz | Fazua → Garmin, Garmin → Watchlink |
-| Bluetooth LE | 2.4 GHz | Watchlink → Watch, Watch ↔ iPhone |
-| Bluetooth Classic (A2DP/HFP) | 2.4 GHz | iPhone → Shokz |
-| GPS (L1/L5) | 1575 / 1176 MHz | Garmin Edge MTB, Apple Watch Ultra 1 |
+| [[ANT+]] | 2.4 GHz | Fazua → Garmin, Garmin → Watchlink |
+| [[Bluetooth LE]] | 2.4 GHz | Watchlink → Watch, Watch ↔ iPhone |
+| [[Bluetooth Classic]] (A2DP/HFP) | 2.4 GHz | iPhone → Shokz |
+| [[GPS]] (L1/L5) | 1575 / 1176 MHz | Garmin Edge MTB, Apple Watch Ultra 1 |
 
 ---
 

@@ -200,10 +200,11 @@ Open-ear design means ambient noise (traffic, trail, other riders) is never mask
 
 | Protocol | Frequency | Used By |
 |----------|-----------|---------|
-| ANT+ | 2.4 GHz | Favero → Garmin, Di2 → Garmin, Varia → Garmin, Garmin → Watchlink |
-| Bluetooth LE | 2.4 GHz | Watchlink → Watch, Watch ↔ iPhone |
-| Bluetooth Classic (A2DP/HFP) | 2.4 GHz | iPhone → Shokz |
-| GPS (L1) | 1575 MHz | Garmin Edge, Apple Watch Ultra 1 |
+| [[ANT+]] | 2.4 GHz | Favero → Garmin, Di2 → Garmin, Varia → Garmin, Garmin → Watchlink |
+| [[Bluetooth LE]] | 2.4 GHz | Watchlink → Watch, Watch ↔ iPhone |
+| [[Bluetooth Classic]] (A2DP/HFP) | 2.4 GHz | iPhone → Shokz |
+| [[GPS]] (L1) | 1575 MHz | Garmin Edge, Apple Watch Ultra 1 |
+| [[E-TUBE]] | Wired | Di2 internal bus (levers → junction box → derailleur) |
 
 ---
 
